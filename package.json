@@ -1,0 +1,14 @@
+{
+  "name": "telegram-proxy",
+  "version": "1.0.0",
+  "description": "SOCKS5 proxy for Telegram",
+  "main": "proxy-socks5.js",
+  "scripts": {
+    "start": "node proxy-socks5.js",
+    "dev": "node --watch proxy-socks5.js"
+  },
+  "keywords": ["proxy", "socks5", "telegram"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
